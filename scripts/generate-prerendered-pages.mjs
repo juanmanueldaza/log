@@ -83,7 +83,7 @@ function injectMetaTags(html, title, description, ogImage, canonicalUrl, dateISO
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
     <meta name="twitter:image" content="${ogImage}" />
-    <meta name="twitter:creator" content="@juanmanueldaza" />
+    <meta name="twitter:creator" content="@kbdejavu" />
     <script type="application/ld+json">${jsonLd}</script>`;
 
   // Replace the title

@@ -46,7 +46,7 @@ export function BlogPost() {
         <meta name="twitter:title" content={post.title} />
         <meta name="twitter:description" content={post.description} />
         <meta name="twitter:image" content={ogImage} />
-        <meta name="twitter:creator" content="@juanmanueldaza" />
+        <meta name="twitter:creator" content="@kbdejavu" />
         <meta name="theme-color" content="#0d1b2a" media="(prefers-color-scheme: dark)" />
         <meta name="theme-color" content="#f5f0e1" media="(prefers-color-scheme: light)" />
         <link rel="canonical" href={canonicalUrl} />
